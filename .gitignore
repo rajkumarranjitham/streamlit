@@ -1,0 +1,13 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+
+# Generated accessibility reports
+static/ckdApp/reports/accessibility_report.json
+static/ckdApp/reports/annotated_*.png
