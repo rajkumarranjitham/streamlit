@@ -4,6 +4,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from selenium.common.exceptions import WebDriverException
+
 from services.accessibility_pipeline import AccessibilityScanError
 from services.accessibility_pipeline.reporting.report_generator import generate_html
 from services.accessibility_pipeline.scanner import scan_accessibility_website
@@ -69,11 +71,17 @@ class AccessibilityPipelineTests(unittest.TestCase):
                 ) as chrome,
                 patch(
                     "services.accessibility_pipeline.crawler.autonomous_crawler.crawl_website",
-                    return_value=["https://example.test/"],
+                    return_value=[
+                        "https://example.test/",
+                        "https://example.test/child",
+                    ],
                 ),
                 patch(
                     "services.accessibility_pipeline.selenium_runner.capture.capture",
-                    return_value=[str(screenshot)],
+                    side_effect=[
+                        [str(screenshot)],
+                        WebDriverException("ERR_CONNECTION_CLOSED"),
+                    ],
                 ),
                 patch(
                     "services.accessibility_pipeline.detector.ui_detector.detect",
@@ -120,6 +128,11 @@ class AccessibilityPipelineTests(unittest.TestCase):
             self.assertIn("Annotated Screenshot", report_html)
             self.assertIn("data:image/png;base64,", report_html)
             self.assertIn("sample page text", report_html)
+            self.assertIn("https://example.test/child", report_html)
+            self.assertIn(
+                "Browser navigation failed: ERR_CONNECTION_CLOSED",
+                report_html,
+            )
             self.assertLess(
                 report_html.index("Accessibility Issues"),
                 report_html.index("Annotated Screenshot"),

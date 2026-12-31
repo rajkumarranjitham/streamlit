@@ -4,7 +4,7 @@ import re
 import sys
 import uuid
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urldefrag, urlsplit
 
 from services.accessibility_scanner import (
     AccessibilityScanError,
@@ -54,8 +54,15 @@ def _safe_page_name(url):
     return f"{page_name or 'page'}_{page_hash}"
 
 
+def _error_detail(error):
+    detail = getattr(error, "msg", None) or str(error)
+    detail = detail.strip().splitlines()[0] if detail.strip() else ""
+    return detail or f"{type(error).__name__} (no details provided)"
+
+
 def scan_accessibility_website(url, output_root):
     _validate_start_url(url)
+    start_url, _fragment = urldefrag(url)
 
     try:
         from selenium import webdriver
@@ -96,7 +103,8 @@ def scan_accessibility_website(url, output_root):
         driver = webdriver.Chrome(options=options)
     except WebDriverException as error:
         raise AccessibilityScanError(
-            f"Could not start Chrome for the accessibility scan: {error}",
+            "Could not start Chrome for the accessibility scan: "
+            f"{_error_detail(error)}",
             status_code=503,
         ) from error
 
@@ -105,7 +113,7 @@ def scan_accessibility_website(url, output_root):
         driver.set_page_load_timeout(30)
         pages = crawl_website(
             driver,
-            url,
+            start_url,
             max_pages=MAX_PAGES,
             max_depth=MAX_DEPTH,
         )
@@ -116,16 +124,44 @@ def scan_accessibility_website(url, output_root):
             )
 
         for page in pages:
-            screenshot_files = capture(
-                driver,
-                page,
-                str(screenshot_dir / f"{_safe_page_name(page)}.png"),
-            )
-            if not screenshot_files:
-                raise AccessibilityScanError(
-                    f"No screenshots were captured for {page}.",
-                    status_code=502,
+            try:
+                screenshot_files = capture(
+                    driver,
+                    page,
+                    str(screenshot_dir / f"{_safe_page_name(page)}.png"),
                 )
+                if not screenshot_files:
+                    raise AccessibilityScanError(
+                        f"No screenshots were captured for {page}.",
+                        status_code=502,
+                    )
+            except (AccessibilityScanError, WebDriverException) as error:
+                if page == start_url:
+                    raise
+                reports.append({
+                    "page": page,
+                    "score": None,
+                    "scan_note": (
+                        "Browser checks were skipped for this page after a "
+                        "navigation failure."
+                    ),
+                    "issues": [{
+                        "element": "page",
+                        "severity": "Info",
+                        "issue": (
+                            "Browser navigation failed: "
+                            f"{_error_detail(error)}"
+                        ),
+                        "suggestion": (
+                            "Retry this page individually. Other reachable pages "
+                            "were scanned."
+                        ),
+                        "url": page,
+                    }],
+                    "annotated_images": [],
+                    "ocr_text": "",
+                })
+                continue
 
             detections = []
             annotated_images = []
@@ -169,7 +205,8 @@ def scan_accessibility_website(url, output_root):
             reports.append(report)
     except WebDriverException as error:
         raise AccessibilityScanError(
-            f"The browser scan failed ({type(error).__name__}): {error}",
+            f"The browser scan failed ({type(error).__name__}): "
+            f"{_error_detail(error)}",
             status_code=502,
         ) from error
     finally:
