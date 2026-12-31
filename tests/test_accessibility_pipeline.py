@@ -63,7 +63,10 @@ class AccessibilityPipelineTests(unittest.TestCase):
                 patch(
                     "services.accessibility_pipeline.scanner._validate_start_url"
                 ),
-                patch("selenium.webdriver.Chrome", return_value=driver),
+                patch(
+                    "selenium.webdriver.Chrome",
+                    return_value=driver,
+                ) as chrome,
                 patch(
                     "services.accessibility_pipeline.crawler.autonomous_crawler.crawl_website",
                     return_value=["https://example.test/"],
@@ -103,6 +106,12 @@ class AccessibilityPipelineTests(unittest.TestCase):
                 report_path = scan_accessibility_website(
                     "https://example.test/",
                     Path(temp_dir, "reports"),
+                )
+
+                chrome_options = chrome.call_args.kwargs["options"]
+                self.assertIn(
+                    "--disable-dev-shm-usage",
+                    chrome_options.arguments,
                 )
 
             report_html = Path(report_path).read_text(encoding="utf-8")

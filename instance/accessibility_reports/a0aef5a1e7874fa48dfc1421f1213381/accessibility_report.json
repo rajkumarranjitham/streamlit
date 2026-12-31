@@ -1,0 +1,170 @@
+{
+    "pages": [
+        {
+            "score": 20,
+            "issues": [
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "54 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "35 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "55 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "112 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "31 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "33 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "103 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "43 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "55 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "54 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "93 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "22 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "button",
+                    "severity": "High",
+                    "issue": "Button target size below WCAG minimum",
+                    "current_size": "41 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase button touch area.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "No input fields detected",
+                    "current_size": "-",
+                    "recommended_size": "-",
+                    "suggestion": "Expected for static pages.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "page",
+                    "severity": "High",
+                    "issue": "Many links are too small",
+                    "current_size": "12",
+                    "recommended_size": "24x24 minimum",
+                    "suggestion": "Improve navigation accessibility.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "meta-refresh",
+                    "severity": "critical",
+                    "issue": "Ensure <meta http-equiv=\"refresh\"> is not used for delayed refresh",
+                    "suggestion": "Delayed refresh under 20 hours must not be used",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "Screenshot pixel analysis cannot determine text contrast.",
+                    "suggestion": "Use the browser-based axe-core results to assess contrast.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "OCR was not run: Install the Tesseract OCR executable to enable OCR.",
+                    "suggestion": "Install and configure Tesseract to enable OCR.",
+                    "url": "https://www.udemy.com"
+                }
+            ],
+            "page": "https://www.udemy.com",
+            "annotated_images": [
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\a0aef5a1e7874fa48dfc1421f1213381\\annotated\\annotated_www.udemy.com_d7ccfa4907_1.png"
+            ],
+            "ocr_text": ""
+        }
+    ]
+}

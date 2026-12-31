@@ -2,7 +2,6 @@ import re
 from collections import deque
 from urllib.parse import urldefrag, urljoin, urlsplit
 
-from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 
 from services.accessibility_scanner import AccessibilityScanError
@@ -23,13 +22,15 @@ def _origin(url):
 def extract_internal_links(driver, start_url):
     start_origin = _origin(start_url)
     current_url = getattr(driver, "current_url", start_url)
+    hrefs = driver.execute_script(
+        "return Array.from("
+        "document.querySelectorAll('a[href]'), "
+        "anchor => anchor.getAttribute('href')"
+        ");"
+    ) or []
     links = set()
 
-    for element in driver.find_elements(By.TAG_NAME, "a"):
-        href = element.get_attribute("href")
-        if not href:
-            continue
-
+    for href in hrefs:
         link, _fragment = urldefrag(urljoin(current_url, href))
         if _origin(link) == start_origin:
             links.add(link)
@@ -107,7 +108,8 @@ def crawl_website(driver, start_url, max_pages=MAX_PAGES, max_depth=MAX_DEPTH):
         WebDriverWait(driver, 10).until(
             lambda browser: browser.execute_script(
                 "return document.readyState"
-            ) in {"interactive", "complete"}
+            ) in {"interactive", "complete"},
+            f"The page did not become interactive: {current_url}",
         )
         ensure_page_reachable(driver, current_url)
         visited.add(current_url)

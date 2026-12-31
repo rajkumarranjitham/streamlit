@@ -1,0 +1,53 @@
+{
+    "pages": [
+        {
+            "score": 97,
+            "issues": [
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "No input fields detected",
+                    "current_size": "-",
+                    "recommended_size": "-",
+                    "suggestion": "Expected for static pages.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "page",
+                    "severity": "Low",
+                    "issue": "No interactive elements detected",
+                    "current_size": "-",
+                    "recommended_size": "-",
+                    "suggestion": "Verify page functionality.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "meta-refresh",
+                    "severity": "critical",
+                    "issue": "Ensure <meta http-equiv=\"refresh\"> is not used for delayed refresh",
+                    "suggestion": "Delayed refresh under 20 hours must not be used",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "Screenshot pixel analysis cannot determine text contrast.",
+                    "suggestion": "Use the browser-based axe-core results to assess contrast.",
+                    "url": "https://www.udemy.com"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "OCR was not run: Install the Tesseract OCR executable to enable OCR.",
+                    "suggestion": "Install and configure Tesseract to enable OCR.",
+                    "url": "https://www.udemy.com"
+                }
+            ],
+            "page": "https://www.udemy.com",
+            "annotated_images": [
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\8227798132f1410b987822dac6bf212d\\annotated\\annotated_www.udemy.com_d7ccfa4907_1.png"
+            ],
+            "ocr_text": ""
+        }
+    ]
+}

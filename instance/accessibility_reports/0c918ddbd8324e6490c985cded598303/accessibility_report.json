@@ -1,0 +1,2558 @@
+{
+    "pages": [
+        {
+            "score": 10,
+            "issues": [
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "62 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "47 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "57 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "72 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "33 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "42 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "79 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "42 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "129 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "41 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "238 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "button",
+                    "severity": "High",
+                    "issue": "Button target size below WCAG minimum",
+                    "current_size": "46 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase button touch area.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "58 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "24 x 28",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "92 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "page",
+                    "severity": "High",
+                    "issue": "Many links are too small",
+                    "current_size": "14",
+                    "recommended_size": "24x24 minimum",
+                    "suggestion": "Improve navigation accessibility.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "aria-allowed-role",
+                    "severity": "minor",
+                    "issue": "Ensure role attribute has an appropriate value for the element",
+                    "suggestion": "ARIA role should be appropriate for the element",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "landmark-one-main",
+                    "severity": "moderate",
+                    "issue": "Ensure the document has a main landmark",
+                    "suggestion": "Document should have one main landmark",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "page-has-heading-one",
+                    "severity": "moderate",
+                    "issue": "Ensure that the page, or at least one of its frames contains a level-one heading",
+                    "suggestion": "Page should contain a level-one heading",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "region",
+                    "severity": "moderate",
+                    "issue": "Ensure all page content is contained by landmarks",
+                    "suggestion": "All page content should be contained by landmarks",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "Screenshot pixel analysis cannot determine text contrast.",
+                    "suggestion": "Use the browser-based axe-core results to assess contrast.",
+                    "url": "https://www.google.com"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "OCR was not run: Install the Tesseract OCR executable to enable OCR.",
+                    "suggestion": "Install and configure Tesseract to enable OCR.",
+                    "url": "https://www.google.com"
+                }
+            ],
+            "page": "https://www.google.com",
+            "annotated_images": [
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_ac6bb669e4_1.png"
+            ],
+            "ocr_text": ""
+        },
+        {
+            "score": 0,
+            "issues": [
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "121 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "21 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "129 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "203 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "113 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "153 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "221 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "217 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "20 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "160 x 24",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "186 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "122 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "35 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "121 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "126 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "175 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "318 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "207 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "106 x 24",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "173 x 24",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "33 x 14",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "78 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "109 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "177 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "19 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "83 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "212 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "High",
+                    "issue": "Many links are too small",
+                    "current_size": "27",
+                    "recommended_size": "24x24 minimum",
+                    "suggestion": "Improve navigation accessibility.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "region",
+                    "severity": "moderate",
+                    "issue": "Ensure all page content is contained by landmarks",
+                    "suggestion": "All page content should be contained by landmarks",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "Screenshot pixel analysis cannot determine text contrast.",
+                    "suggestion": "Use the browser-based axe-core results to assess contrast.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "OCR was not run: Install the Tesseract OCR executable to enable OCR.",
+                    "suggestion": "Install and configure Tesseract to enable OCR.",
+                    "url": "https://www.google.com/advanced_search?hl=en-IN&fg=1"
+                }
+            ],
+            "page": "https://www.google.com/advanced_search?hl=en-IN&fg=1",
+            "annotated_images": [
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_advanced_search_61427ff3a6_1.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_advanced_search_61427ff3a6_2.png"
+            ],
+            "ocr_text": ""
+        },
+        {
+            "score": 0,
+            "issues": [
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "66 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "61 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "button",
+                    "severity": "High",
+                    "issue": "Button target size below WCAG minimum",
+                    "current_size": "26 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase button touch area.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "30 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "36 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "34 x 12",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "34 x 11",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "29 x 11",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "22 x 12",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "17 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "16 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "27 x 12",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "82 x 14",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "69 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "30 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "89 x 14",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "188 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "184 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "button",
+                    "severity": "High",
+                    "issue": "Button target size below WCAG minimum",
+                    "current_size": "37 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase button touch area.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "No input fields detected",
+                    "current_size": "-",
+                    "recommended_size": "-",
+                    "suggestion": "Expected for static pages.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "High",
+                    "issue": "Many links are too small",
+                    "current_size": "17",
+                    "recommended_size": "24x24 minimum",
+                    "suggestion": "Improve navigation accessibility.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link-in-text-block",
+                    "severity": "serious",
+                    "issue": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+                    "suggestion": "Links must be distinguishable without relying on color",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "meta-viewport",
+                    "severity": "critical",
+                    "issue": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+                    "suggestion": "Zooming and scaling must not be disabled",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "region",
+                    "severity": "moderate",
+                    "issue": "Ensure all page content is contained by landmarks",
+                    "suggestion": "All page content should be contained by landmarks",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "Screenshot pixel analysis cannot determine text contrast.",
+                    "suggestion": "Use the browser-based axe-core results to assess contrast.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "OCR was not run: Install the Tesseract OCR executable to enable OCR.",
+                    "suggestion": "Install and configure Tesseract to enable OCR.",
+                    "url": "https://www.google.com/history/optout?hl=en-IN&fg=1"
+                }
+            ],
+            "page": "https://www.google.com/history/optout?hl=en-IN&fg=1",
+            "annotated_images": [
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_history_optout_526b49e14b_1.png"
+            ],
+            "ocr_text": ""
+        },
+        {
+            "score": 65,
+            "issues": [
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "65 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "52 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "24 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "37 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "43 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com"
+                },
+                {
+                    "element": "button",
+                    "severity": "High",
+                    "issue": "Button target size below WCAG minimum",
+                    "current_size": "39 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase button touch area.",
+                    "url": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "No input fields detected",
+                    "current_size": "-",
+                    "recommended_size": "-",
+                    "suggestion": "Expected for static pages.",
+                    "url": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com"
+                },
+                {
+                    "element": "meta-viewport",
+                    "severity": "critical",
+                    "issue": "Ensure <meta name=\"viewport\"> does not disable text scaling and zooming",
+                    "suggestion": "Zooming and scaling must not be disabled",
+                    "url": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "Screenshot pixel analysis cannot determine text contrast.",
+                    "suggestion": "Use the browser-based axe-core results to assess contrast.",
+                    "url": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "OCR was not run: Install the Tesseract OCR executable to enable OCR.",
+                    "suggestion": "Install and configure Tesseract to enable OCR.",
+                    "url": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com"
+                }
+            ],
+            "page": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com",
+            "annotated_images": [
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_history_privacyadvisor_search_unauth_62d2d75f94_1.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_history_privacyadvisor_search_unauth_62d2d75f94_2.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_history_privacyadvisor_search_unauth_62d2d75f94_3.png"
+            ],
+            "ocr_text": ""
+        },
+        {
+            "score": 85,
+            "issues": [
+                {
+                    "element": "button",
+                    "severity": "High",
+                    "issue": "Button target size below WCAG minimum",
+                    "current_size": "18 x 37",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase button touch area.",
+                    "url": "https://www.google.com/imghp?hl=en"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "38 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/imghp?hl=en"
+                },
+                {
+                    "element": "aria-allowed-role",
+                    "severity": "minor",
+                    "issue": "Ensure role attribute has an appropriate value for the element",
+                    "suggestion": "ARIA role should be appropriate for the element",
+                    "url": "https://www.google.com/imghp?hl=en"
+                },
+                {
+                    "element": "landmark-one-main",
+                    "severity": "moderate",
+                    "issue": "Ensure the document has a main landmark",
+                    "suggestion": "Document should have one main landmark",
+                    "url": "https://www.google.com/imghp?hl=en"
+                },
+                {
+                    "element": "page-has-heading-one",
+                    "severity": "moderate",
+                    "issue": "Ensure that the page, or at least one of its frames contains a level-one heading",
+                    "suggestion": "Page should contain a level-one heading",
+                    "url": "https://www.google.com/imghp?hl=en"
+                },
+                {
+                    "element": "region",
+                    "severity": "moderate",
+                    "issue": "Ensure all page content is contained by landmarks",
+                    "suggestion": "All page content should be contained by landmarks",
+                    "url": "https://www.google.com/imghp?hl=en"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "Screenshot pixel analysis cannot determine text contrast.",
+                    "suggestion": "Use the browser-based axe-core results to assess contrast.",
+                    "url": "https://www.google.com/imghp?hl=en"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "OCR was not run: Install the Tesseract OCR executable to enable OCR.",
+                    "suggestion": "Install and configure Tesseract to enable OCR.",
+                    "url": "https://www.google.com/imghp?hl=en"
+                }
+            ],
+            "page": "https://www.google.com/imghp?hl=en",
+            "annotated_images": [
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_imghp_f2dce877d9_1.png"
+            ],
+            "ocr_text": ""
+        },
+        {
+            "score": 0,
+            "issues": [
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "46 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "90 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "90 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "142 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "27 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "71 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "124 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "107 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "39 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "134 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "147 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "77 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "36 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "41 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "87 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "87 x 14",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "123 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "60 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "116 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "166 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "171 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "72 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "51 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "42 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "107 x 24",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "153 x 24",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "48 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "143 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "48 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "43 x 24",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "63 x 12",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "47 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "102 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "56 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "89 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "39 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "139 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "104 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "70 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "65 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "92 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "105 x 14",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "40 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "94 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "160 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "49 x 24",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "43 x 24",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "48 x 24",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "92 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "127 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "47 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "42 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "62 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "63 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "30 x 14",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "154 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "147 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "47 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "20 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "93 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "High",
+                    "issue": "Many links are too small",
+                    "current_size": "60",
+                    "recommended_size": "24x24 minimum",
+                    "suggestion": "Improve navigation accessibility.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "image",
+                    "severity": "High",
+                    "issue": "Missing alt attribute",
+                    "suggestion": "Add descriptive alt text.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "image",
+                    "severity": "High",
+                    "issue": "Missing alt attribute",
+                    "suggestion": "Add descriptive alt text.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "image",
+                    "severity": "High",
+                    "issue": "Missing alt attribute",
+                    "suggestion": "Add descriptive alt text.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "Screenshot pixel analysis cannot determine text contrast.",
+                    "suggestion": "Use the browser-based axe-core results to assess contrast.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "OCR was not run: Install the Tesseract OCR executable to enable OCR.",
+                    "suggestion": "Install and configure Tesseract to enable OCR.",
+                    "url": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+                }
+            ],
+            "page": "https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1",
+            "annotated_images": [
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_intl_en_in_ads_fa0d8302e4_1.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_intl_en_in_ads_fa0d8302e4_2.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_intl_en_in_ads_fa0d8302e4_3.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_intl_en_in_ads_fa0d8302e4_4.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_intl_en_in_ads_fa0d8302e4_5.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_intl_en_in_ads_fa0d8302e4_6.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_intl_en_in_ads_fa0d8302e4_7.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_intl_en_in_ads_fa0d8302e4_8.png"
+            ],
+            "ocr_text": ""
+        },
+        {
+            "score": 30,
+            "issues": [
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "38 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "142 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "49 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "35 x 14",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "83 x 24",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "45 x 14",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "54 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "button",
+                    "severity": "High",
+                    "issue": "Button target size below WCAG minimum",
+                    "current_size": "24 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase button touch area.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "20 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "41 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "50 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "High",
+                    "issue": "Many links are too small",
+                    "current_size": "10",
+                    "recommended_size": "24x24 minimum",
+                    "suggestion": "Improve navigation accessibility.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "aria-required-attr",
+                    "severity": "critical",
+                    "issue": "Ensure elements with ARIA roles have all required ARIA attributes",
+                    "suggestion": "Required ARIA attributes must be provided",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "landmark-one-main",
+                    "severity": "moderate",
+                    "issue": "Ensure the document has a main landmark",
+                    "suggestion": "Document should have one main landmark",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "page-has-heading-one",
+                    "severity": "moderate",
+                    "issue": "Ensure that the page, or at least one of its frames contains a level-one heading",
+                    "suggestion": "Page should contain a level-one heading",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "region",
+                    "severity": "moderate",
+                    "issue": "Ensure all page content is contained by landmarks",
+                    "suggestion": "All page content should be contained by landmarks",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "Screenshot pixel analysis cannot determine text contrast.",
+                    "suggestion": "Use the browser-based axe-core results to assess contrast.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "OCR was not run: Install the Tesseract OCR executable to enable OCR.",
+                    "suggestion": "Install and configure Tesseract to enable OCR.",
+                    "url": "https://www.google.com/preferences?hl=en-IN&fg=1"
+                }
+            ],
+            "page": "https://www.google.com/preferences?hl=en-IN&fg=1",
+            "annotated_images": [
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_preferences_324b849f47_1.png"
+            ],
+            "ocr_text": ""
+        },
+        {
+            "score": 95,
+            "issues": [
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "72 x 13",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/search?sca_esv=0cda33da9df74a08&sxsrf=AKL5yDij0jfOldwSv9CvAy9VAxMfwek8hA:1798712257853&q=New+Year%27s+Eve&ddlx=na&oi=ddle&noiga=1&ct=458094645&hl=en-GB&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgU5zcUMWohbojJBJzzP_LD2_YqURBIqUlFHX3js1fCkNm2hrn-k-794NIcBfc0cXFAP7B28osXzBLrqHnt2eqlz0uMoyHIpEdomY95kfy-qiNCWsHhivlm4e1FZYEgYPnh4dgIxI%3D&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4QPXoECAEQAw"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "No input fields detected",
+                    "current_size": "-",
+                    "recommended_size": "-",
+                    "suggestion": "Expected for static pages.",
+                    "url": "https://www.google.com/search?sca_esv=0cda33da9df74a08&sxsrf=AKL5yDij0jfOldwSv9CvAy9VAxMfwek8hA:1798712257853&q=New+Year%27s+Eve&ddlx=na&oi=ddle&noiga=1&ct=458094645&hl=en-GB&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgU5zcUMWohbojJBJzzP_LD2_YqURBIqUlFHX3js1fCkNm2hrn-k-794NIcBfc0cXFAP7B28osXzBLrqHnt2eqlz0uMoyHIpEdomY95kfy-qiNCWsHhivlm4e1FZYEgYPnh4dgIxI%3D&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4QPXoECAEQAw"
+                },
+                {
+                    "element": "html-has-lang",
+                    "severity": "serious",
+                    "issue": "Ensure every HTML document has a lang attribute",
+                    "suggestion": "<html> element must have a lang attribute",
+                    "url": "https://www.google.com/search?sca_esv=0cda33da9df74a08&sxsrf=AKL5yDij0jfOldwSv9CvAy9VAxMfwek8hA:1798712257853&q=New+Year%27s+Eve&ddlx=na&oi=ddle&noiga=1&ct=458094645&hl=en-GB&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgU5zcUMWohbojJBJzzP_LD2_YqURBIqUlFHX3js1fCkNm2hrn-k-794NIcBfc0cXFAP7B28osXzBLrqHnt2eqlz0uMoyHIpEdomY95kfy-qiNCWsHhivlm4e1FZYEgYPnh4dgIxI%3D&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4QPXoECAEQAw"
+                },
+                {
+                    "element": "landmark-one-main",
+                    "severity": "moderate",
+                    "issue": "Ensure the document has a main landmark",
+                    "suggestion": "Document should have one main landmark",
+                    "url": "https://www.google.com/search?sca_esv=0cda33da9df74a08&sxsrf=AKL5yDij0jfOldwSv9CvAy9VAxMfwek8hA:1798712257853&q=New+Year%27s+Eve&ddlx=na&oi=ddle&noiga=1&ct=458094645&hl=en-GB&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgU5zcUMWohbojJBJzzP_LD2_YqURBIqUlFHX3js1fCkNm2hrn-k-794NIcBfc0cXFAP7B28osXzBLrqHnt2eqlz0uMoyHIpEdomY95kfy-qiNCWsHhivlm4e1FZYEgYPnh4dgIxI%3D&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4QPXoECAEQAw"
+                },
+                {
+                    "element": "page-has-heading-one",
+                    "severity": "moderate",
+                    "issue": "Ensure that the page, or at least one of its frames contains a level-one heading",
+                    "suggestion": "Page should contain a level-one heading",
+                    "url": "https://www.google.com/search?sca_esv=0cda33da9df74a08&sxsrf=AKL5yDij0jfOldwSv9CvAy9VAxMfwek8hA:1798712257853&q=New+Year%27s+Eve&ddlx=na&oi=ddle&noiga=1&ct=458094645&hl=en-GB&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgU5zcUMWohbojJBJzzP_LD2_YqURBIqUlFHX3js1fCkNm2hrn-k-794NIcBfc0cXFAP7B28osXzBLrqHnt2eqlz0uMoyHIpEdomY95kfy-qiNCWsHhivlm4e1FZYEgYPnh4dgIxI%3D&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4QPXoECAEQAw"
+                },
+                {
+                    "element": "region",
+                    "severity": "moderate",
+                    "issue": "Ensure all page content is contained by landmarks",
+                    "suggestion": "All page content should be contained by landmarks",
+                    "url": "https://www.google.com/search?sca_esv=0cda33da9df74a08&sxsrf=AKL5yDij0jfOldwSv9CvAy9VAxMfwek8hA:1798712257853&q=New+Year%27s+Eve&ddlx=na&oi=ddle&noiga=1&ct=458094645&hl=en-GB&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgU5zcUMWohbojJBJzzP_LD2_YqURBIqUlFHX3js1fCkNm2hrn-k-794NIcBfc0cXFAP7B28osXzBLrqHnt2eqlz0uMoyHIpEdomY95kfy-qiNCWsHhivlm4e1FZYEgYPnh4dgIxI%3D&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4QPXoECAEQAw"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "Screenshot pixel analysis cannot determine text contrast.",
+                    "suggestion": "Use the browser-based axe-core results to assess contrast.",
+                    "url": "https://www.google.com/search?sca_esv=0cda33da9df74a08&sxsrf=AKL5yDij0jfOldwSv9CvAy9VAxMfwek8hA:1798712257853&q=New+Year%27s+Eve&ddlx=na&oi=ddle&noiga=1&ct=458094645&hl=en-GB&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgU5zcUMWohbojJBJzzP_LD2_YqURBIqUlFHX3js1fCkNm2hrn-k-794NIcBfc0cXFAP7B28osXzBLrqHnt2eqlz0uMoyHIpEdomY95kfy-qiNCWsHhivlm4e1FZYEgYPnh4dgIxI%3D&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4QPXoECAEQAw"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "OCR was not run: Install the Tesseract OCR executable to enable OCR.",
+                    "suggestion": "Install and configure Tesseract to enable OCR.",
+                    "url": "https://www.google.com/search?sca_esv=0cda33da9df74a08&sxsrf=AKL5yDij0jfOldwSv9CvAy9VAxMfwek8hA:1798712257853&q=New+Year%27s+Eve&ddlx=na&oi=ddle&noiga=1&ct=458094645&hl=en-GB&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgU5zcUMWohbojJBJzzP_LD2_YqURBIqUlFHX3js1fCkNm2hrn-k-794NIcBfc0cXFAP7B28osXzBLrqHnt2eqlz0uMoyHIpEdomY95kfy-qiNCWsHhivlm4e1FZYEgYPnh4dgIxI%3D&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4QPXoECAEQAw"
+                }
+            ],
+            "page": "https://www.google.com/search?sca_esv=0cda33da9df74a08&sxsrf=AKL5yDij0jfOldwSv9CvAy9VAxMfwek8hA:1798712257853&q=New+Year%27s+Eve&ddlx=na&oi=ddle&noiga=1&ct=458094645&hl=en-GB&si=AE1YtOruOSDH5h0KlIqwNcNYS7e3cFcPRS41TGgpXOwnNEOgU5zcUMWohbojJBJzzP_LD2_YqURBIqUlFHX3js1fCkNm2hrn-k-794NIcBfc0cXFAP7B28osXzBLrqHnt2eqlz0uMoyHIpEdomY95kfy-qiNCWsHhivlm4e1FZYEgYPnh4dgIxI%3D&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4QPXoECAEQAw",
+            "annotated_images": [
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_search_906963fcb3_1.png"
+            ],
+            "ocr_text": ""
+        },
+        {
+            "score": 0,
+            "issues": [
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "42 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "152 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "90 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "87 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "71 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "210 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "46 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "69 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "button",
+                    "severity": "High",
+                    "issue": "Button target size below WCAG minimum",
+                    "current_size": "58 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase button touch area.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "71 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "button",
+                    "severity": "High",
+                    "issue": "Button target size below WCAG minimum",
+                    "current_size": "24 x 29",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase button touch area.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "61 x 14",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "45 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "150 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "62 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "280 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "108 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "46 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "51 x 12",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "120 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "46 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "63 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "45 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "63 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "93 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "90 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "24 x 26",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "118 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "94 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "129 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "109 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "145 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "192 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "143 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "75 x 14",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "124 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "51 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "153 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "190 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "58 x 17",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "23 x 27",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "74 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "63 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "43 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "23 x 24",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "86 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "156 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "132 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "98 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "147 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "148 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "103 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "68 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "25 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "133 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "High",
+                    "issue": "Many links are too small",
+                    "current_size": "53",
+                    "recommended_size": "24x24 minimum",
+                    "suggestion": "Improve navigation accessibility.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "image",
+                    "severity": "High",
+                    "issue": "Missing alt attribute",
+                    "suggestion": "Add descriptive alt text.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "image",
+                    "severity": "High",
+                    "issue": "Missing alt attribute",
+                    "suggestion": "Add descriptive alt text.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "image",
+                    "severity": "High",
+                    "issue": "Missing alt attribute",
+                    "suggestion": "Add descriptive alt text.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "Screenshot pixel analysis cannot determine text contrast.",
+                    "suggestion": "Use the browser-based axe-core results to assess contrast.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "OCR was not run: Install the Tesseract OCR executable to enable OCR.",
+                    "suggestion": "Install and configure Tesseract to enable OCR.",
+                    "url": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+                }
+            ],
+            "page": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1",
+            "annotated_images": [
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_services_94670a9247_1.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_services_94670a9247_2.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_services_94670a9247_3.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_services_94670a9247_4.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_services_94670a9247_5.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_services_94670a9247_6.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_services_94670a9247_7.png",
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_services_94670a9247_8.png"
+            ],
+            "ocr_text": ""
+        },
+        {
+            "score": 10,
+            "issues": [
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "62 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "47 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "57 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "72 x 21",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "33 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "42 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "77 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "42 x 19",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "127 x 18",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "41 x 15",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "228 x 20",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "button",
+                    "severity": "High",
+                    "issue": "Button target size below WCAG minimum",
+                    "current_size": "46 x 23",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase button touch area.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "24 x 28",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "49 x 16",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Link target size below WCAG minimum",
+                    "current_size": "92 x 22",
+                    "recommended_size": "24 x 24 px minimum",
+                    "suggestion": "Increase clickable padding.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "page",
+                    "severity": "High",
+                    "issue": "Many links are too small",
+                    "current_size": "14",
+                    "recommended_size": "24x24 minimum",
+                    "suggestion": "Improve navigation accessibility.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "link",
+                    "severity": "Medium",
+                    "issue": "Empty link text",
+                    "suggestion": "Provide visible text.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "aria-allowed-role",
+                    "severity": "minor",
+                    "issue": "Ensure role attribute has an appropriate value for the element",
+                    "suggestion": "ARIA role should be appropriate for the element",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "landmark-one-main",
+                    "severity": "moderate",
+                    "issue": "Ensure the document has a main landmark",
+                    "suggestion": "Document should have one main landmark",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "page-has-heading-one",
+                    "severity": "moderate",
+                    "issue": "Ensure that the page, or at least one of its frames contains a level-one heading",
+                    "suggestion": "Page should contain a level-one heading",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "region",
+                    "severity": "moderate",
+                    "issue": "Ensure all page content is contained by landmarks",
+                    "suggestion": "All page content should be contained by landmarks",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "Screenshot pixel analysis cannot determine text contrast.",
+                    "suggestion": "Use the browser-based axe-core results to assess contrast.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                },
+                {
+                    "element": "page",
+                    "severity": "Info",
+                    "issue": "OCR was not run: Install the Tesseract OCR executable to enable OCR.",
+                    "suggestion": "Install and configure Tesseract to enable OCR.",
+                    "url": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo"
+                }
+            ],
+            "page": "https://www.google.com/setprefs?sig=0_8mMYImdqcUnoQjjrAtgRGHN4RiM%3D&hl=bn&source=homepage&sa=X&ved=2ahUKEwiKv7mptf2YAxXiDjQIHXXlJR4Q2ZgBegQIARAo",
+            "annotated_images": [
+                "C:\\Users\\Diwali 6\\Downloads\\streamlit\\instance\\accessibility_reports\\0c918ddbd8324e6490c985cded598303\\annotated\\annotated_www.google.com_setprefs_e0605f1be9_1.png"
+            ],
+            "ocr_text": ""
+        }
+    ]
+}

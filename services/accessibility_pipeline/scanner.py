@@ -87,6 +87,7 @@ def scan_accessibility_website(url, output_root):
     options.page_load_strategy = "eager"
     options.add_argument("--headless=new")
     options.add_argument("--disable-gpu")
+    options.add_argument("--disable-dev-shm-usage")
     options.add_argument("--window-size=1440,1000")
     if os.name != "nt":
         options.add_argument("--no-sandbox")
@@ -168,7 +169,7 @@ def scan_accessibility_website(url, output_root):
             reports.append(report)
     except WebDriverException as error:
         raise AccessibilityScanError(
-            f"The browser scan failed: {error}",
+            f"The browser scan failed ({type(error).__name__}): {error}",
             status_code=502,
         ) from error
     finally:

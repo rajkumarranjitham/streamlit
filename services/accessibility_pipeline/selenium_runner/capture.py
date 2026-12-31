@@ -1,6 +1,8 @@
 import time
 from pathlib import Path
 
+from selenium.webdriver.support.ui import WebDriverWait
+
 from ..crawler.autonomous_crawler import ensure_page_reachable
 
 
@@ -10,6 +12,16 @@ def capture(driver, url, output_file):
 
     driver.set_page_load_timeout(30)
     driver.get(url)
+    WebDriverWait(driver, 20).until(
+        lambda browser: browser.execute_script(
+            "return Boolean(document.body && ("
+            "document.body.innerText.trim() || "
+            "Array.from(document.images).some("
+            "image => image.complete && image.naturalWidth > 0"
+            ") || document.querySelector('canvas, video, svg')));"
+        ),
+        "The page did not render text or visual content within 20 seconds.",
+    )
     ensure_page_reachable(driver, url)
     time.sleep(1)
 
